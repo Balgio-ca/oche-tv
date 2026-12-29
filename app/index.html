@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, user-scalable=no">
+<title>Oche TV</title>
+<link rel="stylesheet" href="style.css">
+<script src="$WEBAPIS/webapis/webapis.js"></script>
+</head>
+<body>
+<div id="home" class="view">
+  <div id="scroll">
+    <header id="top" data-row>
+      <span class="brand">Oche<b>TV</b></span>
+      <button class="tab f" id="nav-search"></button>
+      <button class="tab f" id="nav-account"></button>
+      <span id="clock"></span>
+    </header>
+    <section id="hero"></section>
+    <div id="rows"></div>
+  </div>
+</div>
+<div id="search" class="view" hidden>
+  <div id="search-scroll">
+    <div class="searchbar" data-row><input id="q" class="f" type="text" autocomplete="off" spellcheck="false"><button class="f" id="follow" hidden></button></div>
+    <p id="search-note"></p>
+    <div id="tips" class="btns" data-row hidden></div>
+    <div id="results"></div>
+  </div>
+</div>
+<div id="account" class="view" hidden></div>
+<div id="player" class="view" hidden>
+  <video id="video" playsinline></video>
+  <div id="spin" hidden></div>
+  <div id="osd">
+    <div class="osd-in">
+      <h2 id="p-title"></h2>
+      <div id="preview" hidden><div id="preview-img"></div></div>
+      <div class="line"><i id="p-buf"></i><i id="p-fill"></i><u id="p-dot"></u></div>
+      <div class="times"><span id="p-pos"></span><span id="p-state"></span><span id="p-dur"></span></div>
+      <div id="p-opts" data-row></div>
+    </div>
+  </div>
+</div>
+<div id="dialog" hidden><div class="box"><p id="d-text"></p><div data-row id="d-btns"></div></div></div>
+<div id="toast" hidden></div>
+<script src="js/vendor/hls.min.js"></script>
+<script src="js/vendor/amazon-cognito-identity.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/util.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/player.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
